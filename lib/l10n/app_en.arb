@@ -1,0 +1,31 @@
+{
+  "@@locale": "en",
+  "appTitle": "Pin Compas",
+  "poweredBy": "powered by bai & cursor",
+  "freeze": "Freeze",
+  "refreshOnce": "Refresh once",
+  "live": "Live",
+  "frozenHint": "Sensors paused — tap Refresh once or Live",
+  "liveHint": "Live mode — sensors active, uses more battery",
+  "addPin": "Add pin",
+  "addLocation": "Add location",
+  "savedPins": "Saved pins",
+  "noPinsYet": "No saved pins yet",
+  "pinName": "Name",
+  "gettingLocation": "Getting current location…",
+  "save": "Save",
+  "cancel": "Cancel",
+  "locationUnavailable": "Location unavailable",
+  "compassUnavailable": "Compass unavailable",
+  "locationPermissionDenied": "Location permission denied",
+  "nameRequired": "Enter a name",
+  "deletePin": "Remove pin",
+  "maxPinsReached": "Maximum {maxPins} saved pins. Delete one to add another.",
+  "@maxPinsReached": {
+    "placeholders": {
+      "maxPins": {
+        "type": "int"
+      }
+    }
+  }
+}

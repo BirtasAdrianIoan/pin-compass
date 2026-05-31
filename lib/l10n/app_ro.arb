@@ -1,0 +1,31 @@
+{
+  "@@locale": "ro",
+  "appTitle": "Pin Compas",
+  "poweredBy": "powered by bai & cursor",
+  "freeze": "Îngheață",
+  "refreshOnce": "Actualizează o dată",
+  "live": "Live",
+  "frozenHint": "Senzori opriți — Actualizează o dată sau Live",
+  "liveHint": "Mod Live — senzori activi, consumă baterie",
+  "addPin": "Adaugă pin",
+  "addLocation": "Adaugă locație",
+  "savedPins": "Pinuri salvate",
+  "noPinsYet": "Niciun pin salvat",
+  "pinName": "Nume",
+  "gettingLocation": "Se obține locația curentă…",
+  "save": "Salvează",
+  "cancel": "Anulează",
+  "locationUnavailable": "Locație indisponibilă",
+  "compassUnavailable": "Busolă indisponibilă",
+  "locationPermissionDenied": "Permisiune locație refuzată",
+  "nameRequired": "Introdu un nume",
+  "deletePin": "Șterge pin",
+  "maxPinsReached": "Maxim {maxPins} pinuri salvate. Șterge un pin pentru a adăuga altul.",
+  "@maxPinsReached": {
+    "placeholders": {
+      "maxPins": {
+        "type": "int"
+      }
+    }
+  }
+}
